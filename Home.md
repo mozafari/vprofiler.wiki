@@ -11,9 +11,9 @@ Clang can be a bit difficult to install.  For help installing Clang, please refe
 
 ## Installation
 To install VProfiler, run the following:
-`cd vprofiler`
-`make`
-`sudo make install`
+    `cd vprofiler`
+    `make`
+    `sudo make install`
 
 If you'd like to install VProfiler to a directory besides <install_prefix>/bin instead of /usr/local/bin, run the following instead of `sudo make install`:
 `sudo make install INSTALL_PREFIX=<your_install_prefix>`
