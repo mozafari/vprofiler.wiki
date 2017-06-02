@@ -3,7 +3,7 @@ VProfiler is a profiler built to examine the predictability of a system.  It can
 ## Requirements
 * Linux
 * Clang
-* g++ 4.8.1+
+* g++ 4.9+
 * Java 1.7+
 * Python 2.7+
 * Boost
