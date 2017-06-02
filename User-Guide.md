@@ -3,7 +3,7 @@ VProfiler's codebase has two distinct components.  First, VProfiler instruments 
 
 ## Using VProfiler
 ### Annotating Your Source Code
-To tell VProfiler what you define as a transaction, you must annotate your source code.  To mark the beginning of a transaction, call `SESSION_START(siid)` where `siid` is a unique string representing the ID of the current semantic interval.  If a thread begins working on the behalf of a specific semantic interval, call `SWITCH_SI(siid)` where siid is the string ID of the semantic interval the thread is switching to work on behalf of.  Finally, when a transaction ends, call `SESSION_END(success)` where success is 1 if the transaction was successful and 0 otherwise.
+To tell VProfiler what you define as a transaction, you must annotate your source code.  To mark the beginning of a transaction, call `SESSION_START(siid)` where `siid` is a unique string representing the ID of the current semantic interval.  If a thread begins working on the behalf of a specific semantic interval, call `SWITCH_SI(siid)` where `siid` is the string ID of the semantic interval the thread is switching to work on behalf of.  Finally, when a transaction ends, call `SESSION_END(success)` where success is 1 if the transaction was successful and 0 otherwise.
 
 ### Instrumenting Your Synchronization Calls
 
