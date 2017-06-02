@@ -7,8 +7,20 @@ To tell VProfiler what you define as a transaction, you must annotate your sourc
 
 ### Instrumenting Your Synchronization Calls
 
-To properly construct the variance tree, VProfiler specifically instruments all synchronization functions.  To allow VProfiler to do this, you must construct a text file with one synchronization function per line laid out as follows:
+To properly construct the variance tree, VProfiler instruments all synchronization functions.  To allow VProfiler to do this, you must construct a text file with one synchronization function per line laid out as follows:
 
-<fully qualified function name> <function type>
+`<fully qualified function name> <function type>`
 
-Function
+Here, `<fully qualified function name>` is the fully qualified function name and `<function type>` is the type of synchronization function this function is.  `<function type>` may take one of the following values:
+
+|  Function Type  |
+|-----------------|
+| MUTEX_LOCK      |
+| MUTEX_UNLOCK    |
+| CV_WAIT         |
+| CV_SIGNAL       |
+| CV_BROADCAST    |
+| QUEUE_ENQUEUE   |
+| QUEUE_DEQUEUE   |
+| MESSAGE_SEND    |
+| MESSAGE_RECEIVE |
