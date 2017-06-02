@@ -52,4 +52,5 @@ To use VProfiler, you must set all of the following required options:
 | --selected_fxns             | These are the functions you'd eventually like to be instrumented.                                                                                                                        |
 
 Then, vprofiler can be run like so:
+
 `vprofiler -b <build_script_path> -r <run_script_path> -o <orig_dir_path> -s <source_dir_path> -p <synch_fxns_txt_file> -c <path_to_compilation_db> -m <path_to_main_file> -t <target_fxn> --heights_file <path_to_height_file> -d <path_to_data_dir> -k <num_factors_to_select> --root_fxn <root_function> --selected_fxns <optional list of selected functions to instrument>`
