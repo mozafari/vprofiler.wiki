@@ -6,6 +6,7 @@ VProfiler is a profiler built to examine the predictability of a system.  It can
 * g++ 4.8.1+
 * Java 1.7+
 * Python 2.7+
+* Boost
 
 Clang can be a bit difficult to install.  For help installing Clang, please refer to this [Clang installation guide](https://clang.llvm.org/get_started.html).
 
