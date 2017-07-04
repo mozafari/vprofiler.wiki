@@ -49,7 +49,7 @@ Here is a list of parameters that VProfiler takes in:
 | Option                      | Significance                                                                                                                                                                            |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | -b, --build_script          | The path to the script which will automatically recompile your source tree.                                                                                                             |
-| -r, --run_script            | The path to the script which will automatically run your experiments and download their results                                                                                         |
+| -e, --run_script            | The path to the script which will automatically run your experiments and download their results                                                                                         |
 | -s, --source_dir            | This is the root of your source tree.                                                               |
 | -p, --parallelism_functions | This is the path to the text file as described in section "Instrumenting Your Synchronization Calls".                                                                                   |
 | -c, --compilation_db        | This is the path to the generated compilation database file.                                                                                                                            |
