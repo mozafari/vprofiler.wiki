@@ -7,7 +7,7 @@ VProfiler is a profiler built to examine the predictability of a system.  It can
 * Python 2.7+
 * Boost
 
-File `python_deps` contains a list of python packages required by VProfiler. Use your favorite package to install them.
+File `python_deps` contains a list of python packages required by VProfiler. Use your favorite package manager to install them.
 
 Clang can be a bit difficult to install.  For help installing Clang, please refer to this [Clang installation guide](https://clang.llvm.org/get_started.html).
 
