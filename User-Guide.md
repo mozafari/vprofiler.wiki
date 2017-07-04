@@ -55,7 +55,7 @@ Here is a list of parameters that VProfiler takes in:
 | -c, --compilation_db        | This is the path to the generated compilation database file.                                                                                                                            |
 | -t, --target_func           | This is the function that encapsulates the execution of semantic intervals in the application.                                                                                 |
 | -k                          | The number of functions VProfiler reports in each iteration.                                                                                                                                          |
-| --root_funcs                | A list of entry functions for all threads in the application. This should only be used when `target_func` cannot be determined, e.g., in event-based systems where not any single function encapsulates the execution of semantic intervals.             |
+| -r, --root_funcs            | A list of entry functions for all threads in the application. This should only be used when `target_func` cannot be determined, e.g., in event-based systems where not any single function encapsulates the execution of semantic intervals.             |
 
 Note that whenever a function name is needed, the format of the name should be:
 
