@@ -63,8 +63,12 @@ Note that whenever a function name is needed, the format of the name should be:
 
 Then, vprofiler can be run like so if there exists a target function:
 
-`vprofiler -b [build_script_path] -r [run_script_path] -s <source_dir_path> -c <path_to_compilation_db> -t [target_func] -k <num_factors_to_select>`
+```
+vprofiler -b [build_script_path] -r [run_script_path] -s <source_dir_path> -c <path_to_compilation_db> -t [target_func] -k <num_factors_to_select>
+```
 
 or like this if there is no such target function:
 
-`vprofiler -b [build_script_path] -r [run_script_path] -s <source_dir_path> -c <path_to_compilation_db> -r [root_funcs] -k <num_factors_to_select>`
+```
+vprofiler -b [build_script_path] -r [run_script_path] -s <source_dir_path> -c <path_to_compilation_db> -r [root_funcs] -k <num_factors_to_select>
+```
