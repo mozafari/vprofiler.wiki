@@ -72,3 +72,6 @@ or like this if there is no such target function:
 ```
 vprofiler -b [build_script_path] -r [run_script_path] -s <source_dir_path> -c <path_to_compilation_db> -r [root_funcs] -k <num_factors_to_select>
 ```
+
+## Limitations
+Due to limitations of Clang libtool, VProfiler is unable to handle function calls with templated class objects as arguments. Also, currently VProfiler does not provide support to application that uses function pointers. In such cases, VProfiler will not be able to automatically resolve the function actually invoked.
