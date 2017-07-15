@@ -1,5 +1,7 @@
 Table of Contents
 =================
+
+-e
      * [General Architecture](#general-architecture)
       * [Using VProfiler](#using-vprofiler)
          * [Instrumenting Your Synchronization Calls](#instrumenting-your-synchronization-calls)
