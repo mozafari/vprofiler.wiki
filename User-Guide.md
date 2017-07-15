@@ -1,15 +1,14 @@
 Table of Contents
 =================
 
--e
-     * [General Architecture](#general-architecture)
-      * [Using VProfiler](#using-vprofiler)
-         * [Instrumenting Your Synchronization Calls](#instrumenting-your-synchronization-calls)
-         * [Annotating Your Source Code](#annotating-your-source-code)
-         * [Compiling and Running Experiments](#compiling-and-running-experiments)
-         * [Generating compile_commands.json](#generating-compile_commandsjson)
-      * [VProfiler Usage](#vprofiler-usage)
-      * [Limitations](#limitations)
+* [General Architecture](#general-architecture)
+* [Using VProfiler](#using-vprofiler)
+    * [Instrumenting Your Synchronization Calls](#instrumenting-your-synchronization-calls)
+    * [Annotating Your Source Code](#annotating-your-source-code)
+    * [Compiling and Running Experiments](#compiling-and-running-experiments)
+    * [Generating compile_commands.json](#generating-compile_commandsjson)
+* [VProfiler Usage](#vprofiler-usage)
+* [Limitations](#limitations)
 
 ## General Architecture
 VProfiler's codebase has two distinct components.  First, VProfiler instruments your code and adds calls to enable tracking of latency throughout your system.  Second, VProfiler runs post processing on the logs produced by the instrumented code to build a variance tree.  The post processing selects the top k nodes within the variance tree contributing to variance in the system and returns them to the user.  If the user deems these k nodes not specific enough, VProfiler then instruments a function chosen by the user which is farther down in the call graph than the one currently picked.  VProfiler iterates through this process until the user determines the results appropriate.
