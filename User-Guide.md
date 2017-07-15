@@ -1,7 +1,7 @@
 Table of Contents
 =================
 
--e       * [General Architecture](#general-architecture)
+     * [General Architecture](#general-architecture)
       * [Using VProfiler](#using-vprofiler)
          * [Instrumenting Your Synchronization Calls](#instrumenting-your-synchronization-calls)
          * [Annotating Your Source Code](#annotating-your-source-code)
