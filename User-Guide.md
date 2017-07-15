@@ -2,7 +2,7 @@ Table of Contents
 =================
 
 * [General Architecture](#general-architecture)
-* [Using VProfiler](#using-vprofiler)
+* [Preparations for VProfiler](#using-vprofiler)
     * [Instrumenting Your Synchronization Calls](#instrumenting-your-synchronization-calls)
     * [Annotating Your Source Code](#annotating-your-source-code)
     * [Compiling and Running Experiments](#compiling-and-running-experiments)
