@@ -75,3 +75,6 @@ vprofiler -b [build_script_path] -r [run_script_path] -s <source_dir_path> -c <p
 
 ## Limitations
 Due to limitations of Clang libtool, VProfiler is unable to handle function calls with templated class objects as arguments. Also, currently VProfiler does not provide support to application that uses function pointers. In such cases, VProfiler will not be able to automatically resolve which function is actually invoked.
+
+VProfiler currently supports only applications written in C/C++. Also, it does not support semantic intervals involving multiple nodes in distributed systems.
+
