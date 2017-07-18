@@ -9,8 +9,6 @@ VProfiler is a profiler built to examine the predictability of a system.  It can
 
 File `python_deps` contains a list of python packages required by VProfiler. Use your favorite package manager to install them.
 
-Clang can be a bit difficult to install.  For help installing Clang, please refer to this [Clang installation guide](https://clang.llvm.org/get_started.html). You can also find more detailed articles about Clang installation and troubleshooting like [this](http://btorpey.github.io/blog/2015/01/02/building-clang/) from the web.
-
 ## Installation
 To install VProfiler, run the following:
 ```
