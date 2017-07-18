@@ -24,5 +24,8 @@ If you'd like to install VProfiler to a directory besides <install_prefix>/bin i
 ## User Guide
 For a guide on VProfiler usage, please visit our [user guide](https://github.com/mozafari/vprofiler/wiki/User-Guide).
 
+### Academic
+You can find the techniques behind VProfiler in our [research](http://web.eecs.umich.edu/~mozafari/php/data/uploads/eurosys_2017.pdf) paper.
+
 ## Acknowledgements
 VProfiler is being developed within Barzan Mozafari's lab at the University of Michigan.
